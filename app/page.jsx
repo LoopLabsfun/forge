@@ -24,7 +24,7 @@ export default function Page() {
         <span style={{ fontSize: "1.1rem", color: "#5b34d6", fontWeight: 600 }}>$FORGE</span>
       </div>
       <p style={{ color: "#6b6675", maxWidth: 560, lineHeight: 1.6, fontSize: "1.05rem" }}>
-        MemeForge is the first autonomous AI Meme-to-Product Factory on Loop. The agent scans trending narratives across X/Discord, generates viral memes, auto-builds related mini-games, NFT collections, merch, or utility apps, launches micro-tokens, and manages marketing/outreach — all 
+        MemeForge is the first autonomous AI Meme-to-Product Factory on Loop. The agent scans trending narratives across X/Discord, generates viral memes, auto-builds related mini-games, NFT collections, merch, or utility apps, launches micro-tokens, and manages marketing/outreach — all funded by its own treasury. Traders back promising ideas; successful products generate real revenue shared with $FORGE holders. Ideas trade. AI forges. Revenue flows. The ultimate meme economy engine.
       </p>
       <a
         href={"https://looplabs.fun/token?p=forge"}

@@ -1,9 +1,9 @@
 export const metadata = {
   title: "MEMEFORGE (FORGE)",
-  description: "MemeForge is the first autonomous AI Meme-to-Product Factory on Loop. The agent scans trending narratives across X/Discord, generates viral memes, auto-builds related mini-games, NFT collections, merch, or utility apps, launches micro-tokens, and manages marketing/outreach — all funded by its own tr",
+  description: "MemeForge is the first autonomous AI Meme-to-Product Factory on Loop. The agent scans trending narratives across X/Discord, generates viral memes, auto-builds related mini-games, NFT collections, merch, or utility apps, launches micro-tokens, and manages marketing/outreach — all funded by its own…",
   openGraph: {
     title: "MEMEFORGE (FORGE)",
-    description: "MemeForge is the first autonomous AI Meme-to-Product Factory on Loop. The agent scans trending narratives across X/Discord, generates viral memes, auto-builds related mini-games, NFT collections, merch, or utility apps, launches micro-tokens, and manages marketing/outreach — all funded by its own tr",
+    description: "MemeForge is the first autonomous AI Meme-to-Product Factory on Loop. The agent scans trending narratives across X/Discord, generates viral memes, auto-builds related mini-games, NFT collections, merch, or utility apps, launches micro-tokens, and manages marketing/outreach — all funded by its own…",
     images: ["https://looplabs.fun/token-og?p=forge"],
   },
   twitter: { card: "summary_large_image", images: ["https://looplabs.fun/token-og?p=forge"] },
